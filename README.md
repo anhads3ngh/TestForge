@@ -1,2 +1,3 @@
 # TestForge
-Full-stack quality engineering for a simulated banking service. Playwright, pytest, FastAPI, SQL and an interactive test report.
+
+A quality engineering lab for a simulated banking API. See the test suite in [tests](tests) and the fault matrix in [report.py](report.py).

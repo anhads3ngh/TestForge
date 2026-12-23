@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Transfer sandbox</title>
+<style>body{max-width:440px;margin:8vh auto;font:18px system-ui;color:#173335}input,button{display:block;padding:12px;margin:12px 0;font:inherit}button{background:#123532;color:white;border:0;border-radius:8px}</style>
+<h1>Transfer to savings</h1><p>Simulated accounts · CAD</p>
+<p id="balances"></p><form><label>Amount in cents<input type="number" min="1" required></label>
+<button>Transfer</button></form><output role="status"></output>
+<script>
+const output=document.querySelector('output'),form=document.querySelector('form')
+async function refresh(){
+ const b=await (await fetch('/balances')).json()
+ document.querySelector('#balances').textContent='Checking $'+(b.checking/100).toFixed(2)+' · Savings $'+(b.savings/100).toFixed(2)
+}
+refresh()
+form.onsubmit=async e=>{
+ e.preventDefault()
+ const button=form.querySelector('button')
+ button.disabled=true
+ try{
+ const response=await fetch('/transfers',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({reference:crypto.randomUUID(),cents:Number(form.querySelector('input').value)})})
+ await refresh()
+ output.textContent=response.ok?'Transfer complete':'Transfer declined'
+ }catch{output.textContent='Check balances before retrying'}finally{button.disabled=false}
+}
+</script></html>
