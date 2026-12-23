@@ -1,0 +1,554 @@
+[
+  {
+    "mode": "limit",
+    "seconds": 6.936,
+    "rows": [
+      {
+        "name": "invalid_amount[zero]",
+        "layer": "api",
+        "ms": 278,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[negative]",
+        "layer": "api",
+        "ms": 227,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[fraction]",
+        "layer": "api",
+        "ms": 224,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[boolean]",
+        "layer": "api",
+        "ms": 223,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[string]",
+        "layer": "api",
+        "ms": 222,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[null]",
+        "layer": "api",
+        "ms": 235,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[above-cap]",
+        "layer": "api",
+        "ms": 236,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[empty]",
+        "layer": "api",
+        "ms": 229,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[space]",
+        "layer": "api",
+        "ms": 244,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[too-long]",
+        "layer": "api",
+        "ms": 221,
+        "failed": false
+      },
+      {
+        "name": "exact_balance",
+        "layer": "api",
+        "ms": 173,
+        "failed": true
+      },
+      {
+        "name": "retry_returns_receipt",
+        "layer": "api",
+        "ms": 324,
+        "failed": false
+      },
+      {
+        "name": "reused_reference_with_changed_amount",
+        "layer": "api",
+        "ms": 320,
+        "failed": false
+      },
+      {
+        "name": "concurrent_withdrawals",
+        "layer": "api",
+        "ms": 216,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[success]",
+        "layer": "browser",
+        "ms": 1244,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[overdraft]",
+        "layer": "browser",
+        "ms": 520,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[small-change]",
+        "layer": "browser",
+        "ms": 523,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[one-cent]",
+        "layer": "data",
+        "ms": 220,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[99-cents]",
+        "layer": "data",
+        "ms": 234,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[dollar]",
+        "layer": "data",
+        "ms": 236,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[mixed]",
+        "layer": "data",
+        "ms": 222,
+        "failed": false
+      },
+      {
+        "name": "rollback_after_ledger_error",
+        "layer": "data",
+        "ms": 266,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "mode": "retry",
+    "seconds": 7.134,
+    "rows": [
+      {
+        "name": "invalid_amount[zero]",
+        "layer": "api",
+        "ms": 390,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[negative]",
+        "layer": "api",
+        "ms": 229,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[fraction]",
+        "layer": "api",
+        "ms": 221,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[boolean]",
+        "layer": "api",
+        "ms": 218,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[string]",
+        "layer": "api",
+        "ms": 226,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[null]",
+        "layer": "api",
+        "ms": 215,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[above-cap]",
+        "layer": "api",
+        "ms": 251,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[empty]",
+        "layer": "api",
+        "ms": 220,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[space]",
+        "layer": "api",
+        "ms": 222,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[too-long]",
+        "layer": "api",
+        "ms": 223,
+        "failed": false
+      },
+      {
+        "name": "exact_balance",
+        "layer": "api",
+        "ms": 219,
+        "failed": false
+      },
+      {
+        "name": "retry_returns_receipt",
+        "layer": "api",
+        "ms": 277,
+        "failed": true
+      },
+      {
+        "name": "reused_reference_with_changed_amount",
+        "layer": "api",
+        "ms": 323,
+        "failed": false
+      },
+      {
+        "name": "concurrent_withdrawals",
+        "layer": "api",
+        "ms": 214,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[success]",
+        "layer": "browser",
+        "ms": 1271,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[overdraft]",
+        "layer": "browser",
+        "ms": 530,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[small-change]",
+        "layer": "browser",
+        "ms": 629,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[one-cent]",
+        "layer": "data",
+        "ms": 222,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[99-cents]",
+        "layer": "data",
+        "ms": 219,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[dollar]",
+        "layer": "data",
+        "ms": 221,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[mixed]",
+        "layer": "data",
+        "ms": 218,
+        "failed": false
+      },
+      {
+        "name": "rollback_after_ledger_error",
+        "layer": "data",
+        "ms": 268,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "mode": "rounding",
+    "seconds": 8.596,
+    "rows": [
+      {
+        "name": "invalid_amount[zero]",
+        "layer": "api",
+        "ms": 255,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[negative]",
+        "layer": "api",
+        "ms": 221,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[fraction]",
+        "layer": "api",
+        "ms": 225,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[boolean]",
+        "layer": "api",
+        "ms": 219,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[string]",
+        "layer": "api",
+        "ms": 224,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[null]",
+        "layer": "api",
+        "ms": 260,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[above-cap]",
+        "layer": "api",
+        "ms": 231,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[empty]",
+        "layer": "api",
+        "ms": 220,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[space]",
+        "layer": "api",
+        "ms": 226,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[too-long]",
+        "layer": "api",
+        "ms": 226,
+        "failed": false
+      },
+      {
+        "name": "exact_balance",
+        "layer": "api",
+        "ms": 220,
+        "failed": false
+      },
+      {
+        "name": "retry_returns_receipt",
+        "layer": "api",
+        "ms": 315,
+        "failed": false
+      },
+      {
+        "name": "reused_reference_with_changed_amount",
+        "layer": "api",
+        "ms": 315,
+        "failed": false
+      },
+      {
+        "name": "concurrent_withdrawals",
+        "layer": "api",
+        "ms": 234,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[success]",
+        "layer": "browser",
+        "ms": 1416,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[overdraft]",
+        "layer": "browser",
+        "ms": 546,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[small-change]",
+        "layer": "browser",
+        "ms": 1991,
+        "failed": true
+      },
+      {
+        "name": "total_conserved[one-cent]",
+        "layer": "data",
+        "ms": 215,
+        "failed": true
+      },
+      {
+        "name": "total_conserved[99-cents]",
+        "layer": "data",
+        "ms": 217,
+        "failed": true
+      },
+      {
+        "name": "total_conserved[dollar]",
+        "layer": "data",
+        "ms": 221,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[mixed]",
+        "layer": "data",
+        "ms": 213,
+        "failed": true
+      },
+      {
+        "name": "rollback_after_ledger_error",
+        "layer": "data",
+        "ms": 254,
+        "failed": false
+      }
+    ]
+  },
+  {
+    "mode": "clean",
+    "seconds": 6.822,
+    "rows": [
+      {
+        "name": "invalid_amount[zero]",
+        "layer": "api",
+        "ms": 245,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[negative]",
+        "layer": "api",
+        "ms": 224,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[fraction]",
+        "layer": "api",
+        "ms": 216,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[boolean]",
+        "layer": "api",
+        "ms": 222,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[string]",
+        "layer": "api",
+        "ms": 217,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[null]",
+        "layer": "api",
+        "ms": 256,
+        "failed": false
+      },
+      {
+        "name": "invalid_amount[above-cap]",
+        "layer": "api",
+        "ms": 224,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[empty]",
+        "layer": "api",
+        "ms": 228,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[space]",
+        "layer": "api",
+        "ms": 228,
+        "failed": false
+      },
+      {
+        "name": "invalid_reference[too-long]",
+        "layer": "api",
+        "ms": 217,
+        "failed": false
+      },
+      {
+        "name": "exact_balance",
+        "layer": "api",
+        "ms": 217,
+        "failed": false
+      },
+      {
+        "name": "retry_returns_receipt",
+        "layer": "api",
+        "ms": 319,
+        "failed": false
+      },
+      {
+        "name": "reused_reference_with_changed_amount",
+        "layer": "api",
+        "ms": 319,
+        "failed": false
+      },
+      {
+        "name": "concurrent_withdrawals",
+        "layer": "api",
+        "ms": 282,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[success]",
+        "layer": "browser",
+        "ms": 1077,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[overdraft]",
+        "layer": "browser",
+        "ms": 526,
+        "failed": false
+      },
+      {
+        "name": "transfer_feedback[small-change]",
+        "layer": "browser",
+        "ms": 572,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[one-cent]",
+        "layer": "data",
+        "ms": 239,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[99-cents]",
+        "layer": "data",
+        "ms": 225,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[dollar]",
+        "layer": "data",
+        "ms": 225,
+        "failed": false
+      },
+      {
+        "name": "total_conserved[mixed]",
+        "layer": "data",
+        "ms": 219,
+        "failed": false
+      },
+      {
+        "name": "rollback_after_ledger_error",
+        "layer": "data",
+        "ms": 261,
+        "failed": false
+      }
+    ]
+  }
+]
